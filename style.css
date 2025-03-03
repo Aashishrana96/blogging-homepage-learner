@@ -1,0 +1,10 @@
+.custom-carousel {
+    max-width: 600px; /* Set your desired width */
+    max-height: 300px; /* Set your desired height */
+    margin: 0 auto; /* Center the carousel */
+  }
+  
+  .custom-carousel .carousel-inner img {
+    object-fit: cover; /* Ensures images fit within the given height and width */
+    max-height: 300px; /* Match the height of the carousel */
+  }
